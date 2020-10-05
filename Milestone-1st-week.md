@@ -1,5 +1,5 @@
+# 웹앱
 메인화면(일정 생성) 구현, 지도 검색 & 표시
-
 ## 클라이언트
 ### UI 구성
 메인 일정생성 페이지
@@ -21,3 +21,10 @@
 ## 엔드포인트
 - 주소검색: /api/location/search (GET)
 - 일정생성: /api/plan/make (PUT)
+
+# 일정 생성 알고리즘
+server/modules/planMaker.js에 일정 생성 기능 구현
+- input: 선택된 장소 목록 array, 여행일수
+- input example: [[[x좌표, y좌표], 장소성격(tour, restaurant, cafe, bar)], ...] (임시형식)
+- 해당 input으로 장소 성격 고려하여 최적 경로 생성
+- 아직은 숙소 고려 X (숙소도 따라 이동한다고 가정)
