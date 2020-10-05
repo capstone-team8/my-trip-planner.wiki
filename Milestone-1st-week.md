@@ -22,7 +22,7 @@
 - 주소검색: /api/location/search (GET)
 - 일정생성: /api/plan/make (PUT)
 
-# 일정 생성 알고리즘
+# 일정 생성 모듈
 server/modules/planMaker.js에 일정 생성 기능 구현
 - input: 선택된 장소 목록 array, 여행일수
 - input example: [[[x좌표, y좌표], 장소성격(tour, restaurant, cafe, bar)], ...] (임시형식)
